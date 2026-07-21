@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Protótipo conceitual local. Remover o bloqueio somente após aprovação,
+# validação de conteúdo e publicação autorizada.

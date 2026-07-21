@@ -1,0 +1,214 @@
+{
+  "generatedAt": "2026-07-21T01:45:00.892Z",
+  "viewports": [
+    {
+      "name": "mobile-390x844",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "metrics": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 10036,
+        "viewportMeta": "width=device-width, initial-scale=1",
+        "h1Count": 1,
+        "formCount": 1,
+        "mainSections": 10
+      },
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "screenshot": "screenshots/home-mobile-390x844.png"
+    },
+    {
+      "name": "tablet-768x1024",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "metrics": {
+        "innerWidth": 768,
+        "innerHeight": 1024,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "scrollHeight": 6756,
+        "viewportMeta": "width=device-width, initial-scale=1",
+        "h1Count": 1,
+        "formCount": 1,
+        "mainSections": 10
+      },
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "screenshot": "screenshots/home-tablet-768x1024.png"
+    },
+    {
+      "name": "desktop-1440x900",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "metrics": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 6952,
+        "viewportMeta": "width=device-width, initial-scale=1",
+        "h1Count": 1,
+        "formCount": 1,
+        "mainSections": 10
+      },
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "screenshot": "screenshots/home-desktop-1440x900.png"
+    },
+    {
+      "name": "ultrawide-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "status": 200,
+      "metrics": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "clientWidth": 1920,
+        "scrollWidth": 1920,
+        "scrollHeight": 6974,
+        "viewportMeta": "width=device-width, initial-scale=1",
+        "h1Count": 1,
+        "formCount": 1,
+        "mainSections": 10
+      },
+      "overflow": false,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "screenshot": "screenshots/home-ultrawide-1920x1080.png"
+    }
+  ],
+  "routeSmoke": [
+    {
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "title": "Electrician in Kountze, TX | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/emergency-electrician-kountze-tx/",
+      "status": 200,
+      "errors": [],
+      "title": "Emergency Electrician in Kountze, TX | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/electrical-services/",
+      "status": 200,
+      "errors": [],
+      "title": "Electrical Services in Kountze, TX | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/electrical-repair/",
+      "status": 200,
+      "errors": [],
+      "title": "Electrical Repair in Kountze, TX | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/panel-upgrades/",
+      "status": 200,
+      "errors": [],
+      "title": "Electrical Panel Upgrades in Kountze, TX | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/generator-services/",
+      "status": 200,
+      "errors": [],
+      "title": "Generator Installation & Repair in Kountze, TX | Yates",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/ev-charger-installation/",
+      "status": 200,
+      "errors": [],
+      "title": "EV Charger Installation in Kountze, TX | Yates",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "errors": [],
+      "title": "About Yates Electrical Services | Kountze, TX",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "errors": [],
+      "title": "Reviews | Yates Electrical Services in Kountze, TX",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/service-area/",
+      "status": 200,
+      "errors": [],
+      "title": "Electrician Service Area | Kountze, TX | Yates",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "errors": [],
+      "title": "Contact Yates Electrical Services | Kountze, TX",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    },
+    {
+      "route": "/privacy/",
+      "status": 200,
+      "errors": [],
+      "title": "Privacy Policy Draft | Yates Electrical Services",
+      "h1Count": 1,
+      "lang": "en-US",
+      "jsonLdValid": true
+    }
+  ],
+  "interactions": {
+    "menuOpened": true,
+    "menuClosedByEscape": true,
+    "faqOpened": true,
+    "skipLinkFocused": true,
+    "formMessageVisible": true,
+    "noNetworkOnSubmit": true
+  },
+  "axe": {
+    "violations": []
+  }
+}

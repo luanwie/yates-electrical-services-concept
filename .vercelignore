@@ -1,0 +1,9 @@
+.git/
+.vercel/
+__pycache__/
+tests/
+screenshots/
+lighthouse/
+*.md
+build_pages.py
+browser-qa-results.json
