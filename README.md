@@ -1,6 +1,13 @@
 # Yates Electrical Services — MVP conceitual
 
-Protótipo local, não oficial, reconstruído do zero a partir da auditoria passiva fornecida em 20–21/07/2026.
+Protótipo conceitual, não oficial, reconstruído do zero a partir da auditoria passiva fornecida em 20–21/07/2026.
+
+## Links públicos
+
+- **Demonstração Vercel:** https://yates-electrical-services-concept.vercel.app/
+- **Código no GitHub:** https://github.com/luanwie/yates-electrical-services-concept
+
+O deploy público mantém aviso de protótipo, `robots.txt` bloqueado e header HTTP `X-Robots-Tag: noindex, nofollow`.
 
 ## Objetivo
 
@@ -12,6 +19,8 @@ Converter necessidades elétricas locais em duas jornadas claras:
 ## Stack
 
 HTML semântico, CSS mobile-first e JavaScript mínimo. Não há framework, backend, cookies, analytics, mapa incorporado ou dependência JavaScript externa.
+
+O logo conceitual original está em `assets/yates-logo.svg`. Ele reinterpreta a referência fornecida sem copiar literalmente sua composição.
 
 ## Executar
 
@@ -36,7 +45,7 @@ python -m unittest discover -s tests -v
 - Configurar canal empresarial e política de privacidade revisada antes de ativar formulário.
 - Revalidar avaliações e autorização de reprodução; o MVP não fixa nota nem copia depoimentos.
 - Fazer revisão jurídica e técnica do conteúdo de segurança.
-- Nenhum deploy foi realizado.
+- O deploy disponível é somente uma demonstração conceitual; não substitui nem altera o site oficial.
 
 ## Estrutura
 
